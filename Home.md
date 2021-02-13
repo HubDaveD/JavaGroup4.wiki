@@ -9,8 +9,8 @@ Welcome to the JavaGroup4 wiki!
 
 
 ## Test Strategy is important to.
-Positive testing
-Negative testing
-Boundary checking
-range checking
+* Positive testing
+* Negative testing
+* Boundary checking
+* range checking
 
