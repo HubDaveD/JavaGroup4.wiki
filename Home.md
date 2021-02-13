@@ -11,17 +11,20 @@ Welcome to the JavaGroup4 wiki!
 
 ## Non Functional requirements - 
 * reliability testing
-* usability testing - can the end user follow instructios easily from program
+* usability testing - can the end user follow instructions easily from program
+* ect
 
 
 ## Test Strategy is important to.
+* White box
+* black box 
 * Positive testing
 * Negative testing
 * Boundary checking
 * range checking
 
 ## Code coverage
-statement coverage
-decision coverage or condition coverage
+* statement coverage
+* decision coverage or condition coverage
 
 
